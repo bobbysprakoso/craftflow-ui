@@ -1,0 +1,11 @@
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Local agent lockfiles and state
+.openbot/
+.DS_Store
+*.log
+tmp/
